@@ -1,11 +1,11 @@
-Welcome to the group10_project1 wiki!
+# Welcome to the group10_project1 wiki!
 
 ***
 
 ***
 
 
-Group Members:
+## Group Members:
 
 Brandon Thenell
 
