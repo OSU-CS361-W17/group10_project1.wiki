@@ -1,6 +1,3 @@
-
-***
-
 1.	As a user, I want to be able to see my own board so that I can determine how many hits/misses the computer has.
 
 2.	As a user, I want to be able to see when my/computers shot has hit or missed so that I can determine the progress of the game.
@@ -25,10 +22,9 @@
 
 12.	As a user, I want to be able to restart the game at any point so that if I feel like there is no chance of winning I can try again.
 
-13.	As a user I want to be able to hear audio when the ships make actions so that the game becomes more immersive.
+13.	As a user, I want to be able to hear audio when the ships make actions so that the game becomes more immersive.
 
+14.	As a user, I want to be able to select a difficulty of CPU so that I can add/remove challenge from the game.
 
-
-
-
+15.	As a user, I want multiplayer functionality so that I can play against my friends.
 
