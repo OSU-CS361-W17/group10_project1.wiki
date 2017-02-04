@@ -51,7 +51,7 @@
 **Conversation:**
 * 	Computer must place its own pieces without user input
 * 	Once pieces are placed, they should remain hidden from sight
-* 	
+
 
 **Confirmation:**
 
