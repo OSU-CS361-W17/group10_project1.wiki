@@ -1,6 +1,6 @@
 
 
-# First User Story – Out of Bounds
+# First User Story – Ship Placement -- Liv
 
 ***
 
@@ -17,7 +17,7 @@
 *       Test to ensure no ships can be placed on top of each other
 *       Test to ensure the entered coordinates are actually where ship gets placed
 
-# Second User Story – Fire Check
+# Second User Story – Fire Check  -- Max
 
 **Card:** As a user, I want to be able to see when my/computers shot has hit or missed so that I can determine the progress of the game.
 
@@ -32,7 +32,7 @@
 *       Ensure where user fires is actually the spot that gets shot at.
       
 
-# Third User Story – Sunk ship
+# Third User Story – Sunk ship -- Nathan
 **Card:** As a user, I want to know when I have sunk a ship so that I can determine the progress of the game.
 
 **Conversation:**
@@ -45,7 +45,7 @@
 *       Ensure all spots of the ship have been hit before ship is sunk
 *       Ensure user knows when a ship is sunk
 
-# Fourth User Story – Computer generated Board
+# Fourth User Story – Computer generated Board -- Brandon
 **Card:**  As a user, I want the computer player to initialize its own board so that I do not know where its pieces are.
 
 **Conversation:**
