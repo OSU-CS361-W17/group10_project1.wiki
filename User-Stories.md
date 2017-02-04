@@ -45,7 +45,7 @@
 *       Ensure all spots of the ship have been hit before ship is sunk
 *       Ensure user knows when a ship is sunk
 
-# Fourth User Story – Custom Board size
+# Fourth User Story – Computer generated Board
 **Card:**  As a user, I want the computer player to initialize its own board so that I do not know where its pieces are.
 
 **Conversation:**
